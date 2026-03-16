@@ -1,0 +1,230 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#eee;
+display:flex;
+justify-content:center;
+padding:30px;
+}
+
+.invoice-container{
+width:800px;
+background:white;
+}
+
+/* HEADER */
+
+.header{
+background:#7f4aa0;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:25px;
+align-items:center;
+}
+
+.logo-section{
+display:flex;
+align-items:center;
+gap:10px;
+}
+.company-info{
+font-size:13px;
+line-height:18px;
+color: #e2eaaa;
+/* margin-right: 200px; */
+}
+
+.invoice-title h1{
+color:#e2eaaa;
+}
+
+/* BILL + DETAILS */
+
+.info-section{
+display:flex;
+justify-content:space-between;
+padding:25px;
+background:#f4f4f4;
+}
+
+.bill-to h4{
+margin-bottom:10px;
+font-size: large;
+}
+
+.invoice-details p{
+margin-bottom:2px;
+}
+
+.bill{
+    margin-top: -7px;
+}
+
+.info-section{
+display:flex;
+justify-content:space-between;
+padding:25px;
+background:#efefef;
+}
+
+.bill-to{
+font-size:14px;
+}
+
+.bill-to h4{
+margin-bottom:10px;
+}
+
+.invoice-details{
+width:320px;
+}
+
+.row{
+display:flex;
+margin-bottom:6px;
+}
+.row.big{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.label{
+width:150px;
+}
+
+.value{
+color:#333;
+text-align: right;
+flex: 1;
+}
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+thead{
+background:#d6e46a;
+}
+
+th,td{
+padding:10px;
+text-align:left;
+border-bottom:1px solid #ddd;
+font-size:14px;
+}
+
+th:nth-child(1),
+td:nth-child(1){
+width:50px;
+text-align:center;
+}
+
+th:nth-child(3),
+td:nth-child(3){
+text-align:center;
+}
+
+/* TOTAL SECTION */
+
+.totals{
+display:flex;
+justify-content:space-between;
+padding:30px;
+}
+
+.payment{
+font-size:14px;
+}
+
+.amounts{
+width:250px;
+}
+
+.line{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+}
+
+.balance{
+display:flex;
+justify-content:space-between;
+background:#d6e46a;
+padding:10px;
+border-radius:20px;
+font-weight:bold;
+}
+
+.balance span:first-child{
+background:#7f4aa0;
+color:white;
+padding:5px 15px;
+border-radius:20px;
+margin-right:10px;
+}
+
+/* SIGNATURE */
+
+.signature{
+display:flex;
+justify-content:flex-end;
+padding:30px;
+}
+
+.sign img{
+width:120px;
+}
+
+.sign p{
+text-align:center;
+font-size:13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.info-section{
+flex-direction:column;
+gap:20px;
+}
+
+.totals{
+flex-direction:column;
+gap:20px;
+}
+
+.amounts{
+width:100%;
+}
+
+}
+.logo-box{
+width:200px;
+height:120px;
+display:flex;
+align-items:center;
+justify-content:center;
+background: white;
+border-radius: 4px;
+padding:5px;
+}
+.logo-box img{
+width:100%;
+height:100%;
+object-fit:cover;
+}

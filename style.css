@@ -1,0 +1,194 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+padding:30px;
+display:flex;
+justify-content:center;
+}
+
+.invoice{
+background:white;
+max-width:900px;
+width:100%;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+
+.invoice-header{
+background:#7e4a9e;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:25px;
+flex-wrap:wrap;
+}
+
+.logo-section{
+display:flex;
+gap:20px;
+}
+
+.logo{
+background:white;
+color:#444;
+font-weight:bold;
+padding:25px;
+}
+
+.company-info {
+font-size:18px;
+margin-bottom:5px;
+color: #d6d98b;
+}
+
+.invoice-title h1{
+font-size:32px;
+color:#d6d98b;
+margin-top: 50px;
+}
+
+/* BILL INFO */
+
+.invoice-info{
+display:flex;
+justify-content:space-between;
+padding:20px;
+flex-wrap:wrap;
+gap:15px;
+}
+
+
+.bill-to h3{
+margin-bottom:10px;
+}
+
+/* TABLE */
+
+.table-container{
+padding:0 25px 25px 25px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+thead{
+background:#d6d98b;
+}
+
+th,td{
+padding:10px;
+text-align:left;
+border-bottom:1px solid #ddd;
+}
+
+/* TOTAL */
+
+.totals{
+display:flex;
+justify-content:space-between;
+padding:25px;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.amounts p{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+}
+
+.balance{
+display:flex;
+justify-content:space-between;
+background:#d6d98b;
+padding:10px;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* SIGN */
+
+.signature{
+text-align:right;
+padding:30px;
+}
+
+.sign{
+font-family:cursive;
+font-size:30px;
+margin-bottom:5px;
+}
+
+/* MOBILE */
+
+@media (max-width:700px){
+
+.invoice-header{
+flex-direction:column;
+gap:20px;
+}
+
+.invoice-info{
+flex-direction:column;
+}
+
+.totals{
+flex-direction:column;
+}
+
+.invoice-title h1{
+font-size:26px;
+}
+
+}
+.bold{
+font-weight:700;
+}
+
+.fade{
+color:#9a9a9a;
+font-weight:500;
+}
+
+.balance{
+display:flex;
+width:260px;
+border-radius:30px;
+overflow:hidden;
+}
+
+.balance-text{
+background:#7e4a9e;
+color:white;
+padding:8px 20px;
+font-weight:700;
+}
+
+.balance-amount{
+background:#d6d98b;
+padding:8px 20px;
+font-weight:700;
+}
+
+thead{
+background:#d6d98b;
+color:#7e4a9e;
+font-weight:600;
+}
+
+table td{
+color:#444;
+}
+
+.payment p{
+line-height:1.6;
+}
