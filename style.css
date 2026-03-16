@@ -164,6 +164,14 @@ td:nth-child(2){
 white-space:nowrap;
 }
 
+.table-wrapper{
+width:100%;
+overflow-x:auto;
+}
+
+.table-wrapper table{
+min-width:650px;   /* table shrink nahi hogi */
+}
 
 .totals{
 display:flex;
@@ -289,15 +297,61 @@ gap:20px;
 }
 
 }
+
 @media (max-width:768px){
 
-table{
-display:block;
-overflow-x:auto;
-white-space:nowrap;
+body{
+padding:10px;
+}
+
+.invoice-container{
+width:100%;
+}
+
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.left-header{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.invoice-title{
+align-self:flex-end;
+font-size:26px;
+}
+
+.info-section{
+flex-direction:column;
+gap:20px;
+}
+
+.totals{
+flex-direction:column;
+gap:20px;
+}
+
+.amounts{
+width:100%;
+display:flex;
+flex-direction:column;
+align-items:flex-end;
+}
+
+.balance{
+width:100%;
+}
+
+.signature{
+justify-content:center;
+padding-right:0;
 }
 
 }
+
 @media (max-width:768px){
 
 .totals{
@@ -321,5 +375,47 @@ width:100%;
 justify-content:center;
 padding-right:0;
 }
+
+}
+@media (max-width:768px){
+
+table,
+thead,
+tbody,
+th,
+td,
+tr{
+display:block;
+width:100%;
+}
+
+thead{
+display:none;   /* header hide */
+}
+
+tr{
+background:#fff;
+margin-bottom:15px;
+border:1px solid #ddd;
+padding:10px;
+}
+
+td{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+border:none;
+}
+
+td::before{
+font-weight:600;
+color:#555;
+}
+
+td:nth-child(1)::before{content:"Sl";}
+td:nth-child(2)::before{content:"Description";}
+td:nth-child(3)::before{content:"Qty";}
+td:nth-child(4)::before{content:"Rate";}
+td:nth-child(5)::before{content:"Amount";}
 
 }
